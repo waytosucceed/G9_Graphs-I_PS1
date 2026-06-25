@@ -1,0 +1,343 @@
+    {
+      "heading": "G9_Plotting Points, Graphing Straight Lines, and Reading Intercepts",
+  "topics": [
+    {
+      "heading": "Plotting Points, Graphing Straight Lines, and Reading Intercepts",
+      "questions": [
+
+  {
+    "questionNo": 1,
+    "question": [
+      "The Cartesian plane is separated into four distinct regions by the crossing of the horizontal x-axis and the vertical y-axis. What is the mathematical term used for these four regions?"
+    ],
+    "options": [
+      "Blocks",
+      "Quadrants",
+      "Sectors",
+      "Zones"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "The central location where the horizontal x-axis and the vertical y-axis meet at right angles is known as the origin. What are the specific coordinates of this origin point?",
+      "<br>The coordinates of the origin are (______, ______)."
+    ],
+    "input": ["", ""],
+    "answer": ["0", "0"]
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "A point is precisely positioned on a Cartesian plane using a coordinate pair (x, y). For the coordinate pair (-5, 9), which number describes the vertical position from the origin?",
+      "<br>The vertical position is described by the number ______."
+    ],
+    "input": [""],
+    "answer": ["9"]
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "Identify the correct quadrant for a point that has a negative x-coordinate and a positive y-coordinate, such as (-6, 2)."
+    ],
+    "options": [
+      "1st Quadrant",
+      "2nd Quadrant",
+      "3rd Quadrant",
+      "4th Quadrant"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Linear relationships are defined by mathematical rules. For the rule y = 5x - 4, find the exact value of y when x = 3."
+    ],
+    "options": [
+      "2",
+      "11",
+      "-1",
+      "15"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "For the linear rule y = -3x + 5, evaluate the equation to find the value of y when x = -4.",
+      "<br>The value is y = ______."
+    ],
+    "input": [""],
+    "answer": ["17"]
+  },
+  {
+  "questionNo": 7,
+  "question": [
+    "A linear relationship gives a set of points that form a perfectly straight line. Which of the following rules represents a linear relationship?"
+  ],
+  "options": [
+    "y = x³ + 1",
+    [
+      "y = ",
+      {
+        "fraction": {
+          "whole": "",
+          "numerator": "4",
+          "denominator": "x"
+        }
+      }
+    ],
+    "y = 2x - 7",
+    [
+      "y = ",
+      {
+        "root": {
+          "value": "x"
+        }
+      }
+    ]
+  ],
+  "answer": 2
+},
+  {
+    "questionNo": 8,
+    "question": [
+      "A straight line graph is defined by the rule y = x - 7. We want to construct a table of values for the domain 0 ≤ x ≤ 3. Complete the missing value in the sequence:<br>",
+      "When x = 0, y = -7",
+      "<br>When x = 1, y = -6",
+      "<br>When x = 2, y = -5",
+      "<br>When x = 3, y = ______"
+    ],
+    "input": [""],
+    "answer": ["-4"]
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "The point where a straight line graph crosses or meets the horizontal x-axis is called the x-intercept. What is mathematically true for EVERY point that lies directly on the x-axis?"
+    ],
+    "options": [
+      "The x-coordinate is 0.",
+      "The y-coordinate is 0.",
+      "Both coordinates are positive.",
+      "The x-coordinate and y-coordinate are equal."
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "If a table of values shows the coordinate pair (0, 12), what special geometrical feature of the straight line does this specific point represent?"
+    ],
+    "options": [
+      "The origin",
+      "The x-intercept",
+      "The y-intercept",
+      "The gradient"
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "Find the coordinates of the y-intercept for the linear rule y = -4x + 15.",
+      "<br>The y-intercept is at (0, ______)."
+    ],
+    "input": [""],
+    "answer": ["15"]
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "You are given a table of values for a straight line:",
+      "<br>x = -1, y = 14",
+      "<br>x = 0, y = 7",
+      "<br>x = 1, y = 0",
+      "<br>x = 2, y = -7",
+      "<br>Using this table, identify the exact coordinates of the x-intercept."
+    ],
+    "options": [
+      "(0, 7)",
+      "(-1, 14)",
+      "(1, 0)",
+      "(2, -7)"
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "Consider the points A(0, 9), B(3, 0), C(0, -6), and D(-8, 0). Which of these points represent x-intercepts on the Cartesian plane?"
+    ],
+    "options": [
+      "Points A and C",
+      "Points B and D",
+      "Only Point B",
+      "Only Point A"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "The cost (C) of running a delivery van for 'n' years can be modelled by the linear relationship: C = 2500n + 15000. Use this rule to precisely calculate the total running cost after 5 years.",
+      "<br>The total running cost is $______."
+    ],
+    "input": [""],
+    "answer": ["27500"]
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "Constructing a table of values is the first step to graphing a line. For the equation y = 3x - 5, what is the correct sequence of y-values if the x-values are 0, 1, 2, 3?"
+    ],
+    "options": [
+      "5, 2, -1, -4",
+      "-5, -2, 1, 4",
+      "-5, -4, -3, -2",
+      "0, 3, 6, 9"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      "Calculate the exact x-coordinate of the x-intercept for the linear rule y = 5x - 20.",
+      "<br>The x-intercept is located at (______, 0)."
+    ],
+    "input": [""],
+    "answer": ["4"]
+  },
+  {
+    "questionNo": 17,
+    "question": [
+      "A straight line passes directly through the origin of the Cartesian plane. What can we definitively state about the intercepts of this line?"
+    ],
+    "options": [
+      "The line has no x-intercept.",
+      "The line has no y-intercept.",
+      "The x-intercept and y-intercept are both at (0, 0).",
+      "The intercepts cannot be determined without the rule."
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 18,
+    "question": [
+      "Identify the Cartesian quadrant where BOTH the horizontal position and the vertical position are completely negative values."
+    ],
+    "options": [
+      "1st Quadrant",
+      "2nd Quadrant",
+      "3rd Quadrant",
+      "4th Quadrant"
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 19,
+    "question": [
+      "A linear relationship follows the general form y = mx + c. The value of 'c' is the y-intercept (where x = 0), and 'm' is the constant rate of change.",
+      "<br>Examine the following table of values:",
+      "<br>x = 0, y = 4",
+      "<br>x = 1, y = 9",
+      "<br>x = 2, y = 14",
+      "<br>x = 3, y = 19",
+      "<br>Which mathematical rule perfectly matches this table?"
+    ],
+    "options": [
+      "y = 4x + 5",
+      "y = 5x + 4",
+      "y = x + 4",
+      "y = 5x - 4"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 20,
+    "question": [
+      "Deduce the linear rule linking x and y for the following table of values, where the values are decreasing:",
+      "<br>x = 0, y = 8",
+      "<br>x = 1, y = 5",
+      "<br>x = 2, y = 2",
+      "<br>x = 3, y = -1",
+      "<br>x = 4, y = -4",
+      "<br>The linear rule is y = ______x + ______."
+    ],
+    "input": ["", ""],
+    "answer": ["-3", "8"]
+  },
+  {
+    "questionNo": 21,
+    "question": [
+      "Sometimes the x-values in a table do not increase by 1, so you must be careful when finding the rate of change.",
+      "<br>x = 0, y = -2",
+      "<br>x = 2, y = 6",
+      "<br>x = 4, y = 14",
+      "<br>x = 6, y = 22",
+      "<br>Find the linear rule linking x and y."
+    ],
+    "options": [
+      "y = 8x - 2",
+      "y = 4x - 2",
+      "y = -2x + 4",
+      "y = 4x + 2"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": [
+      "Without plotting every single point, we can match a linear rule to a graph by checking the intercepts. A straight line graph passes directly through the y-axis at (0, 4) and the x-axis at (2, 0). Which of the following rules belongs to this graph?"
+    ],
+    "options": [
+      "y = 2x + 4",
+      "y = -2x + 4",
+      "y = -0.5x + 4",
+      "y = 4x - 2"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 23,
+    "question": [
+      "A graph shows a straight line passing through the origin (0, 0) and the point (3, -15). What is the rule for this line?",
+      "<br>The rule is y = ______x."
+    ],
+    "input": [""],
+    "answer": ["-5"]
+  },
+  {
+    "questionNo": 24,
+    "question": [
+      "Sometimes the same linear relationship can be written in different ways. Decide which of the following pairs of rules are perfectly mathematically equivalent."
+    ],
+    "options": [
+      "y = 3 - x AND y = x - 3",
+      "y = 5x - 3 AND y = -3 + 5x",
+      "y = 2x + 1 AND y = 2(x + 1)",
+      "y = -4x - 5 AND y = 4x + 5"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 25,
+    "question": [
+      "By expanding the brackets and dividing, decide if the following equation identity is true or false:",
+      "<br>(8x - 20) ÷ 4 = 2x - 5"
+    ],
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0
+  }
+
+
+]
+
+
+    }
+  ]
+}
